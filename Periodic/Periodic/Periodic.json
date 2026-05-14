@@ -1,0 +1,11 @@
+{
+  "id": "Periodic",
+  "name": "Periodic",
+  "prefix": "Periodic",
+  "author": ["Chatternotcheater"],
+  "description": "Periodic Table Elements",
+  "main_file": "Periodic.lua",
+  "priority": "1",
+  "badge_colour": "CC99FF",
+  "version": "1.0.EARLYALPHA",
+}

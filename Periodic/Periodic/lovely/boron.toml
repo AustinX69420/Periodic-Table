@@ -1,0 +1,13 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "if pseudorandom('glass') < G.GAME.probabilities.normal/4 then"
+position = "at"
+payload = "if pseudorandom('glass') < G.GAME.probabilities.normal/(G.GAME.probabilities.glass_break_odds or 4) then"
+match_indent = true
+overwrite = true
